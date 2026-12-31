@@ -3,6 +3,17 @@
 > **Versionsschema:** Solange die App in der Beta ist, bleibt die Versionsnummer bei 0.x.
 > Die früheren Pakete „1.0.0-beta1/2/3“ heißen jetzt 0.13.0, 0.14.0 und 0.15.0. Version 1.0.0 gibt es erst zur Veröffentlichung.
 
+## 0.45.0 – Euer Dorf zieht mit (31.12.2026)
+- Wer das App-Dorf schon gebaut hat, nimmt es beim Verbinden mit Bannerdorf **einmalig als Startvorteil** mit: Die Hausstufe hebt das Haupthaus, jedes gemeinsame Gebäude bringt eine Gebäudestufe
+- Gezählt wird nur, was vor dem Verbinden entstanden ist. In Bannerdorf sinkt dabei nie etwas
+- Die Website braucht Bannerdorf ab 0.53.0
+
+## 0.44.0 – Euer Familiendorf (31.12.2026)
+- **Eigenes Dorf in der App, ganz ohne Bannerdorf:** Jede freigegebene Aufgabe und jede Routine (höchstens 2 am Tag) bringt Tatkraft
+- Jedes Kind hat sein Haus mit 6 Stufen; gemeinsam entstehen Brunnen, Garten, Werkstatt, Bäckerei, Bücherei, Turm, Marktplatz und Leuchtturm
+- Keine Wartezeiten, nichts verfällt, nichts zu kaufen. Schon erledigte Aufgaben zählen mit
+- Wer mit Bannerdorf verbunden ist, sieht stattdessen wie bisher sein Bannerdorf-Dorf
+
 ## 0.43.0 – Dein Dorf (31.12.2026)
 Alles hier gilt **nur**, wenn Eltern einen Helden mit Bannerdorf verbunden haben. Ohne Verbindung bleibt die App, wie sie war.
 - **„Dein Dorf“ in der App:** Haupthaus, laufender Bau, Ausbildung und Tatkraft auf einen Blick, mit Knopf zum Öffnen von Bannerdorf
