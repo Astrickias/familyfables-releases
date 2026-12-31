@@ -3,6 +3,13 @@
 > **Versionsschema:** Solange die App in der Beta ist, bleibt die Versionsnummer bei 0.x.
 > Die früheren Pakete „1.0.0-beta1/2/3“ heißen jetzt 0.13.0, 0.14.0 und 0.15.0. Version 1.0.0 gibt es erst zur Veröffentlichung.
 
+## 0.43.0 – Dein Dorf (31.12.2026)
+Alles hier gilt **nur**, wenn Eltern einen Helden mit Bannerdorf verbunden haben. Ohne Verbindung bleibt die App, wie sie war.
+- **„Dein Dorf“ in der App:** Haupthaus, laufender Bau, Ausbildung und Tatkraft auf einen Blick, mit Knopf zum Öffnen von Bannerdorf
+- **Routinen zählen:** Geschaffte Routinen bringen Tatkraft ins Dorf (höchstens 2 am Tag)
+- Die Belohnungs-Feier sagt, dass die Aufgabe auch dem Dorf hilft (Eldoria-Design)
+- Für „Dein Dorf“ muss der Code auf dem Handy des Kindes eingetragen sein. Die Website braucht Bannerdorf ab 0.52.0
+
 ## 0.42.0 – Kapitel 3: Der flüsternde Wind (31.12.2026)
 - **Staffel 2, Kapitel 3 „Der flüsternde Wind“** (31 Folgen, deutsch und englisch) erscheint ab dem **01.03.2027**, jeden Tag eine Folge: Auf der Sturminsel trägt der Wind jedes Geheimnis weiter
 - **Besuch aus Bannerdorf:** Gerlind und Isa vom Hohlweg suchen ein Stück ihres zerrissenen Banners. Das Kapitel funktioniert auch ohne Bannerdorf
