@@ -3,6 +3,11 @@
 > **Versionsschema:** Solange die App in der Beta ist, bleibt die Versionsnummer bei 0.x.
 > Die früheren Pakete „1.0.0-beta1/2/3“ heißen jetzt 0.13.0, 0.14.0 und 0.15.0. Version 1.0.0 gibt es erst zur Veröffentlichung.
 
+## 0.42.0 – Kapitel 3: Der flüsternde Wind (31.12.2026)
+- **Staffel 2, Kapitel 3 „Der flüsternde Wind“** (31 Folgen, deutsch und englisch) erscheint ab dem **01.03.2027**, jeden Tag eine Folge: Auf der Sturminsel trägt der Wind jedes Geheimnis weiter
+- **Besuch aus Bannerdorf:** Gerlind und Isa vom Hohlweg suchen ein Stück ihres zerrissenen Banners. Das Kapitel funktioniert auch ohne Bannerdorf
+- Neue Region „Sturminsel“, sechs neue Sammelkarten, neue Familien-Momente rund ums Zuhören. Die Geschichte sagt Kindern klar: Ein Geheimnis, das Angst oder Bauchweh macht, erzählt man einem Erwachsenen
+
 ## 0.41.0 – Bannerdorf verbinden (31.12.2026)
 - **Bannerdorf verbinden (Eltern → Funktionen → „Bannerdorf“):** Freigegebene Aufgaben und besiegte Dungeons bringen Geschenke ins Familiendorf. Pro Held mit eigenem Verbindungscode, freiwillig, ohne Namen oder Fotos
 
