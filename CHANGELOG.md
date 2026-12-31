@@ -3,6 +3,12 @@
 > **Versionsschema:** Solange die App in der Beta ist, bleibt die Versionsnummer bei 0.x.
 > Die früheren Pakete „1.0.0-beta1/2/3“ heißen jetzt 0.13.0, 0.14.0 und 0.15.0. Version 1.0.0 gibt es erst zur Veröffentlichung.
 
+## 0.48.0 – Eldoria liest mit (31.12.2026)
+- Mit Bannerdorf verbunden: Eine gelesene Folge bringt auch in Eldoria, der Familienwelt, eine Nachricht vom Meer (Bannerdorf ab 0.54.0)
+
+## 0.47.0 – Updates von hardgaming.net (31.12.2026)
+- Die App holt neue Versionen jetzt von hardgaming.net. Ist die Seite nicht erreichbar, hilft wie bisher das GitHub-Verzeichnis
+
 ## 0.46.0 – Gerät per QR-Code verbinden (31.12.2026)
 - Freiwillig: Im Eltern-Bereich unter „hardgaming.net-Konto“ das Gerät per QR-Code mit dem Familienkonto verbinden. Ohne Passwort in der App
 - Geräte lassen sich in der App trennen und auf der Website abmelden
