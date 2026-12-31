@@ -3,6 +3,12 @@
 > **Versionsschema:** Solange die App in der Beta ist, bleibt die Versionsnummer bei 0.x.
 > Die früheren Pakete „1.0.0-beta1/2/3“ heißen jetzt 0.13.0, 0.14.0 und 0.15.0. Version 1.0.0 gibt es erst zur Veröffentlichung.
 
+## 0.46.0 – Gerät per QR-Code verbinden (31.12.2026)
+- Freiwillig: Im Eltern-Bereich unter „hardgaming.net-Konto“ das Gerät per QR-Code mit dem Familienkonto verbinden. Ohne Passwort in der App
+- Geräte lassen sich in der App trennen und auf der Website abmelden
+- Noch werden keine Aufgaben oder Spielstände übertragen. Ohne Konto bleibt alles wie bisher
+- Die Website braucht das Familienmodul ab 1.4.0
+
 ## 0.45.0 – Euer Dorf zieht mit (31.12.2026)
 - Wer das App-Dorf schon gebaut hat, nimmt es beim Verbinden mit Bannerdorf **einmalig als Startvorteil** mit: Die Hausstufe hebt das Haupthaus, jedes gemeinsame Gebäude bringt eine Gebäudestufe
 - Gezählt wird nur, was vor dem Verbinden entstanden ist. In Bannerdorf sinkt dabei nie etwas
