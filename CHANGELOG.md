@@ -3,6 +3,21 @@
 > **Versionsschema:** Solange die App in der Beta ist, bleibt die Versionsnummer bei 0.x.
 > Die früheren Pakete „1.0.0-beta1/2/3“ heißen jetzt 0.13.0, 0.14.0 und 0.15.0. Version 1.0.0 gibt es erst zur Veröffentlichung.
 
+## 0.41.0 – Bannerdorf verbinden (31.12.2026)
+- **Bannerdorf verbinden (Eltern → Funktionen → „Bannerdorf“):** Freigegebene Aufgaben und besiegte Dungeons bringen Geschenke ins Familiendorf. Pro Held mit eigenem Verbindungscode, freiwillig, ohne Namen oder Fotos
+
+## 0.40.0 – Neue Helden & Staffel 2 (23.10.2026)
+- **Staffel 2: „Das Jahr am Meer“** ist bereits enthalten, öffnet sich aber erst am **01.01.2027**. Die Geschichte knüpft an das Ende von Staffel 1 an: den Leuchtturm auf dem Meer, der seit hundert Jahren dunkel ist
+  - **Ein Kapitel pro Monat, jeden Tag eine Folge.** Die Kapitel spielen im echten Monat – Neujahr, Dreikönigstag, Fasching, Valentinstag und die ersten Frühlingsboten kommen in der Geschichte vor
+  - **Kapitel 1 „Das dunkle Licht“** (31 Folgen) ab 01.01.2027, **Kapitel 2 „Das rote Feuer“** (28 Folgen) ab 01.02.2027. Weitere Kapitel folgen mit späteren Updates
+  - Neue Figuren, Orte am Meer, Minispiele, Entscheidungen, Familien-Momente und Sammelkarten
+  - Die Folgen sind kürzer als in Staffel 1 (2–4 Minuten). Verpasste Tage lassen sich nachholen; die Folge des Tages zählt nicht gegen das Tageslimit von Staffel 1
+  - In der Geschichte lässt sich zwischen Staffel 1 und Staffel 2 wechseln, sobald Staffel 2 verfügbar ist
+- **Freischalt-Code:** Eltern können unter Einstellungen → Geschichte einen Code eingeben, um neue Kapitel vorab in der eigenen Familie zu testen
+- **Neue Heldenbilder:** Alle 7 Klassen sind neu gezeichnet, jeweils als Junge und Mädchen und für mitspielende Eltern als Papa und Mama
+  - Im Charakter-Editor wählt man jetzt „Junge“ oder „Mädchen“ (bei Eltern „Papa“ oder „Mama“). Die Vorschau zeigt den Helden groß, die Klassenliste zeigt passende Bilder
+  - Bestehende Helden behalten ihr altes Bild, bis man im Editor Junge/Mädchen bzw. Papa/Mama auswählt
+
 ## 0.39.0 – Die Häuser (23.10.2026)
 - **Merlins Häuserprüfung:** Beim Öffnen beginnt der Aufnahmeritus. Merlin stellt Fragen mit großen Bildkarten (Erwachsene bekommen eigene Fragen) und empfiehlt ein Haus. Man darf aber auch ein anderes wählen
 - **Anwärter:** Jedes Haus hat einen Hausmeister – Ritterin Leonora (Löwe), Meister Aquilon (Adler), Silvana Flinkzunge (Schlange), Bruder Barnabas (Dachs). Er stellt drei Aufnahmeprüfungen passend zu den Werten des Hauses, zum Beispiel einen Dungeon-Boss besiegen, ein Rezept in der Schmiede entdecken oder eine Quest vor der Erinnerung schaffen. Ist eine Funktion ausgeschaltet, gibt es stattdessen eine andere Prüfung
