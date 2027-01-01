@@ -3,6 +3,9 @@
 > **Versionsschema:** Solange die App in der Beta ist, bleibt die Versionsnummer bei 0.x.
 > Die früheren Pakete „1.0.0-beta1/2/3“ heißen jetzt 0.13.0, 0.14.0 und 0.15.0. Version 1.0.0 gibt es erst zur Veröffentlichung.
 
+## 0.49.0 – Die Welt heißt Funkelsund (01.01.2027)
+- Die Geschichte und die Weltkarte tragen jetzt den Namen Funkelsund. Schloss Eldoria bleibt euer Zuhause darin
+
 ## 0.48.0 – Eldoria liest mit (31.12.2026)
 - Mit Bannerdorf verbunden: Eine gelesene Folge bringt auch in Eldoria, der Familienwelt, eine Nachricht vom Meer (Bannerdorf ab 0.54.0)
 
